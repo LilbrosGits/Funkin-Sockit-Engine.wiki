@@ -2,4 +2,4 @@ Welcome to the Funkin-Sockit-Engine wiki! This essentially teaches you how to mo
 
 General Modding: https://github.com/LilbrosGits/Funkin-Sockit-Engine/wiki/General-Modding
 
-Scripting Documentation:
+Scripting Documentation: https://github.com/LilbrosGits/Funkin-Sockit-Engine/wiki/Scripting-Documentation
