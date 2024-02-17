@@ -29,4 +29,21 @@ these are all functions that are connected to running the game
 - `onCreatePost()` after everything is created
 - `onUpdate(elapsed:Float)` before the game updates
 - `onUpdatePost(elapsed:Float)` after the game updates
-- `onBeatHit()` every beat (if music is playing)
+- `onBeat()` every beat (if music is playing)
+- `onStep()` every step (if music is playing)
+
+# Modcharting (ONLY IN PLAYSTATE)
+these are the extra functions and variables that are only accessed in playstate 
+### Functions
+- `onPause()` when the game is paused
+- `onResume()` when the game is resumed
+- `onNoteHit(note:Note)` when a note is hit
+- `onOpponentNoteHit(note:Note)` when the opponent hits a note
+- `onNoteMiss(note:Note)` when a note is missed
+- `onSongStart()` when the song starts
+### Variables
+- `stage` the stage
+- `notes` the note hud (useful)
+- `hud` the playstate hud
+- `players` the players
+- `this` the state (PlayState) use to get variables that arent documented yet
